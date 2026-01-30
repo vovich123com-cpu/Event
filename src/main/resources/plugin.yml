@@ -1,0 +1,13 @@
+name: Event
+version: '${project.version}'
+main: doubletime.event.Event
+api-version: '1.16'
+depend: [WorldEdit, WorldGuard, Vault]
+commands:
+  event:
+    description: Главная команда ивентов
+    usage: /event
+permissions:
+  Event.admin:
+    description: Права на управление ивентами
+    default: op
